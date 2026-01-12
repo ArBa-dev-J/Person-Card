@@ -4,11 +4,13 @@ import SkillSet from "../SkillSet/SkillSet";
 
 function Card() {
   return (
-    <>
-      <section className="border-2 w-87.5 pb-50 flex flex-col relative left-250">
+    <> 
+      <section className="flex justify-center ">
+        <div className="border-2 w-87.5 pb-50 flex flex-col">
         <Avatar />
         <Intro />
         <SkillSet />
+        </div>
       </section>
     </>
   );
